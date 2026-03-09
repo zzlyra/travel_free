@@ -1,0 +1,26 @@
+{
+  "name": "ai-travel-webapp",
+  "version": "1.0.0",
+  "description": "AI-assisted travel planner with Chinese support, free OpenStreetMap routing, and community info.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "keywords": [
+    "travel",
+    "planner",
+    "google-maps",
+    "itinerary",
+    "chinese"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2"
+  }
+}
